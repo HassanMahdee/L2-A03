@@ -148,8 +148,10 @@ The result is sorted by revenue (highest first), then by event ID.
 ---
 
 ## Viva Video
-[EventHive Viva Video](PASTE-VIVA-LINK-HERE)
-
+https://drive.google.com/file/d/1SDx6QCzzitfvrBuR2sSSMXSHdvBi6I-H/view?usp=drivesdk
+https://drive.google.com/file/d/16qoNABdBjs8iUrp9nSeub1hBtr6z0gSA/view?usp=drivesdk
+https://drive.google.com/file/d/1T7M_f_x6LUwixXoTsN4uHcsAwE096vn0/view?usp=drivesdk
+https://drive.google.com/file/d/1ONV7XWPbES9rcfyuwfBHvlB3YwtkJrVV/view?usp=drivesdk
 ---
 
 ## Conclusion
